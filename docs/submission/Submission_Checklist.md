@@ -23,7 +23,7 @@ Kingston ID: K2635839. Email: K2635839@kingston.ac.uk.
 - Add the video Drive link to Appendix A and APK Drive link to Appendix B.
 - Update the Word table of contents and export the final PDF; check links, formatting and placeholders.
 - Replace the draft PDF in the submission package with your reviewed final report, and rebuild the ZIP.
-- Submit through ELMS following its exact naming, packaging, collaboration and deadline instructions. The brief states 23 November 2026 at 3:55 pm without a timezone; verify ELMS's displayed deadline.
+- Submit through ELMS following its exact naming, packaging, collaboration and deadline instructions. The stated deadline is 27 November 2026 (Navod confirmed 2026-11-25); verify the exact time in ELMS; verify ELMS's displayed deadline.
 
 ## Packaging notes
 
